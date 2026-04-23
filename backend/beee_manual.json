@@ -1,0 +1,204 @@
+{
+  "verification_of_kirchhoffs_laws": {
+    "1": {
+      "title": "Open Software",
+      "details": "Launch the Circuit JS software on your computer.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Create Circuit",
+      "details": "Select File > New and drag components like battery, resistors, and ammeters into the workspace.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Wiring",
+      "details": "Use the wire tool to connect components as per the circuit diagram, creating a node where three or more meet.",
+      "warning": ""
+    },
+    "4": {
+      "title": "Set Voltage",
+      "details": "Click the power source to set the initial voltage, then increment it in steps of 2V.",
+      "warning": ""
+    },
+    "5": {
+      "title": "Data Collection",
+      "details": "Record ammeter readings and calculate the sum of currents entering and leaving the node for KCL.",
+      "warning": ""
+    },
+    "6": {
+      "title": "KVL Verification",
+      "details": "Calculate the sum of voltage drops around the loop and verify they equal the applied voltage.",
+      "warning": ""
+    }
+  },
+  "lead_network_analysis": {
+    "1": {
+      "title": "Setup",
+      "details": "Connect the RC lead circuit as per the diagram and switch on the signal generator.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Input Signal",
+      "details": "Apply a sinusoidal wave at 4Vp-p.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Observation",
+      "details": "Use dual mode on the CRO to observe both input and output waveforms.",
+      "warning": ""
+    },
+    "4": {
+      "title": "Phase Measurement",
+      "details": "Set CRO to X-Y mode to observe the Lissajous pattern and measure V1 and Vm.",
+      "warning": ""
+    }
+  },
+  "lag_network_analysis": {
+    "1": {
+      "title": "Setup",
+      "details": "Connect the RL lag circuit as per the diagram and apply a 4Vp-p sinusoidal wave.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Lissajous Pattern",
+      "details": "Keep the CRO in X-Y mode to measure V1 and Vm from the displayed waveform.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Calculation",
+      "details": "Determine the phase angle using the inverse sine of the V1/Vm ratio.",
+      "warning": ""
+    }
+  },
+  "staircase_wiring": {
+    "1": {
+      "title": "Bulb Connection",
+      "details": "Install the bulb into the holder of the two-way switch wiring section.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Switch Wiring",
+      "details": "Connect the MCB 'L' terminal to the common of SW1, and bridge L1/L2 of SW1 to L1/L2 of SW2.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Final Loop",
+      "details": "Connect the common of SW2 to the bulb and the bulb's other terminal to the MCB neutral.",
+      "warning": ""
+    },
+    "4": {
+      "title": "Power On",
+      "details": "Switch on the MCB and verify the lamp turns ON only when both switches are in the same position.",
+      "warning": ""
+    }
+  },
+  "series_and_parallel_circuits": {
+    "1": {
+      "title": "Simulation Setup",
+      "details": "In Circuit JS, drag a power source, three resistors, and an ammeter to the workspace.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Configuration",
+      "details": "Connect components end-to-end for series or across the same points for parallel.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Measurement",
+      "details": "Run simulation and use meters to record current through and voltage across each resistor.",
+      "warning": ""
+    }
+  },
+  "zener_diode_regulator": {
+    "1": {
+      "title": "Line Regulation",
+      "details": "Connect the circuit, vary input voltage in 1V steps, and record output voltage with a fixed load.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Load Regulation",
+      "details": "Set input voltage to 10V, vary the load resistor in 1k ohm steps, and record output voltage.",
+      "warning": ""
+    }
+  },
+  "clamper_circuits": {
+    "1": {
+      "title": "Positive Setup",
+      "details": "Connect the diode anode to the AC source and cathode to a junction with a capacitor and DC reference.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Negative Setup",
+      "details": "Connect the diode cathode to the AC source and anode to the negative terminal of the DC reference.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Verification",
+      "details": "Verify the output waveform shifts relative to the reference voltage without changing shape.",
+      "warning": ""
+    }
+  },
+  "clipper_circuits": {
+    "1": {
+      "title": "Assembly",
+      "details": "Place a diode in series with a DC reference voltage and a resistor to ground.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Signal Entry",
+      "details": "Apply an AC signal with a peak voltage higher than the clipping level (reference + diode drop).",
+      "warning": ""
+    },
+    "3": {
+      "title": "Observation",
+      "details": "Observe on the voltmeter that the waveform peaks are flattened at the specified level.",
+      "warning": ""
+    }
+  },
+  "rectifier_experiments": {
+    "1": {
+      "title": "Wiring",
+      "details": "Connect the transformer secondary to the diode(s) and load resistor as per the specific rectifier type.",
+      "warning": ""
+    },
+    "2": {
+      "title": "Waveform Analysis",
+      "details": "Connect CRO probes across the load to measure peak value (Vm) and output shape.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Comparison",
+      "details": "Calculate and compare theoretical vs. practical ripple factor and efficiency.",
+      "warning": ""
+    }
+  },
+  "bjt_characteristics": {
+    "1": {
+      "title": "Input Mode",
+      "details": "Fix VCE, vary VBE in steps, and record the base current (IB).",
+      "warning": ""
+    },
+    "2": {
+      "title": "Output Mode",
+      "details": "Fix IB, vary VCE in steps, and record the collector current (IC).",
+      "warning": ""
+    }
+  },
+  "logic_gate_verification": {
+    "1": {
+      "title": "IC Setup",
+      "details": "Insert the IC into the trainer kit and connect VCC (pin 14) and Ground (pin 7).",
+      "warning": "Check continuity of patch chords and verify operating voltage before powering on."
+    },
+    "2": {
+      "title": "Input/Output",
+      "details": "Connect toggle switches to input pins and LEDs to output pins.",
+      "warning": ""
+    },
+    "3": {
+      "title": "Testing",
+      "details": "Apply all binary combinations from the truth table and observe the LED status.",
+      "warning": ""
+    }
+  }
+}
